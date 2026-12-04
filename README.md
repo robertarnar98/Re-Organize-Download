@@ -4,7 +4,7 @@ Plan your Instagram grid on your Mac — drag, crop and arrange photos before yo
 
 ## Watch the 1-minute tour
 
-https://github.com/user-attachments/assets/64190d0d-f9fb-4256-b9a3-e613739765bd
+https://github.com/user-attachments/assets/2003188a-def2-42b5-8a0f-5abd8b4257ff
 
 ## Download
 
