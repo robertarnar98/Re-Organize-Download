@@ -18,7 +18,7 @@ https://github.com/user-attachments/assets/2003188a-def2-42b5-8a0f-5abd8b4257ff
 
 ## Updates
 
-You don't need to come back here. When there's a new version, a blue **Update** button appears at the top of the app — click it and it updates itself in a few seconds. Your grids and photos are kept.
+You don't need to come back here. When there's a new version, a card pops up in the middle of Re-Organize. Click **Update Now** and it updates itself in a few seconds and reopens. Your grids and photos are kept. You can also choose **Re-Organize ▸ Check for Updates…** any time.
 
 ## Privacy
 
